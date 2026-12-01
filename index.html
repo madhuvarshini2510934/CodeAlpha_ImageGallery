@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wander & Wonder - a curated image gallery of mountains, beaches, forests and landscapes.">
+    <title>Wander & Wonder | Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span aria-hidden="true">🌙</span>
+    </button>
+
+    <header class="hero">
+        <p class="eyebrow">Explore • Discover • Capture</p>
+        <h1>Wander <em>&amp;</em> Wonder</h1>
+        <p class="lead">A hand-picked collection of beautiful places around the world.</p>
+    </header>
+
+    <main>
+        <nav class="filters" aria-label="Filter images by category">
+            <button class="filter active" data-category="all" aria-pressed="true">All</button>
+            <button class="filter" data-category="mountains" aria-pressed="false">Mountains</button>
+            <button class="filter" data-category="beaches" aria-pressed="false">Beaches</button>
+            <button class="filter" data-category="forests" aria-pressed="false">Forests</button>
+            <button class="filter" data-category="landscapes" aria-pressed="false">Landscapes</button>
+        </nav>
+
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+        <section class="gallery" id="gallery" aria-label="Image gallery"></section>
+    </main>
+
+    <footer>
+        <p>Photos from Unsplash · Built with HTML, CSS &amp; JavaScript</p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+        <button class="lb-btn lb-close" id="lbClose" aria-label="Close">&times;</button>
+        <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous image">&#10094;</button>
+
+        <figure class="lb-figure">
+            <div class="lb-spinner" id="lbSpinner"></div>
+            <img id="lbImage" src="" alt="">
+            <figcaption>
+                <span id="lbTitle"></span>
+                <small id="lbCounter"></small>
+            </figcaption>
+        </figure>
+
+        <button class="lb-btn lb-next" id="lbNext" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
